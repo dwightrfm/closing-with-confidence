@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#03070b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Closing Course">
+<title>Closing with Confidence | Team RISE</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2333707f'/%3E%3Cpath d='M8 52 L32 30 L56 52Z' fill='white'/%3E%3Ccircle cx='32' cy='30' r='7' fill='%23ffc46b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+@property --pp{syntax:"<percentage>";inherits:true;initial-value:0%}
+:root{
+  color-scheme:dark;
+  --night:#03070b;--deep:#061520;--ink:#f4f8f9;--mut:rgba(228,240,243,.76);--dim:rgba(228,240,243,.5);
+  --teal:#46d9d2;--gold:#ffc46b;--brand:#33707f;--coral:#ff8a5b;--mint:#7fe0a8;
+  --glass:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);
+  --pp:0%;--acc:color-mix(in oklab,var(--teal),var(--gold) var(--pp));
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Instrument Serif","New York",Georgia,serif;
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+html,body{margin:0}
+[hidden]{display:none!important}
+body{min-height:100vh;background:var(--night);color:var(--ink);font:17px/1.62 var(--sans);-webkit-font-smoothing:antialiased}
+.sky{position:fixed;inset:0;z-index:0;pointer-events:none;contain:strict;
+  background:radial-gradient(ellipse 85% calc(28% + var(--pp)*.45) at 50% 108%,color-mix(in oklab,#2a8f96,#ffa45a var(--pp)) 0%,color-mix(in srgb,color-mix(in oklab,#2a8f96,#ffa45a var(--pp)) 28%,transparent) 34%,transparent 72%),
+  linear-gradient(180deg,var(--night) 0%,var(--deep) 52%,color-mix(in oklab,#0b3a44,#5a3a2e var(--pp)) 100%)}
+.sky svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:20vh}
+.wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding-block:28px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.24em;font-size:11.5px;font-weight:500}
+em,.serif{font-family:var(--serif);font-style:italic;font-weight:400}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:44px;height:44px;flex-shrink:0;filter:drop-shadow(0 0 14px rgba(70,217,210,.45))}
+.brand .mono{color:var(--dim)}
+.hero{padding:44px 0 22px;display:grid;gap:18px}
+.eyebrow{display:flex;align-items:center;gap:14px;color:var(--acc)}
+.eyebrow::before{content:"";width:40px;height:1px;background:linear-gradient(90deg,transparent,var(--acc))}
+h1{font-size:clamp(42px,8vw,82px);font-weight:800;letter-spacing:-.05em;line-height:.95;margin:0;text-wrap:balance}
+h1 em{color:var(--acc);font-size:1.08em}
+.lede{font-size:clamp(18px,2.4vw,21px);color:var(--mut);max-width:62ch;margin:0;line-height:1.5}
+.lede b{color:var(--ink);font-weight:600}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chain span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--glass);box-shadow:inset 0 0 0 1px var(--line)}
+.chain i{color:var(--dim);font-style:normal}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 15px var(--sans);color:#03121a;background:var(--acc);border:0;border-radius:999px;padding:12px 20px;text-decoration:none;cursor:pointer}
+.btn.ghost{color:var(--ink);background:var(--glass);box-shadow:inset 0 0 0 1px var(--line);font-weight:600}
+.prog{display:flex;align-items:center;gap:12px;color:var(--mut);font-size:14.5px}
+.prog .m{flex:1;max-width:260px;height:6px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden}
+.prog .m i{display:block;height:100%;width:0;background:var(--mint);border-radius:6px;transition:width .4s}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:10px max(16px,env(safe-area-inset-left,0px));
+  background:color-mix(in srgb,var(--night) 82%,transparent);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--line)}
+.bar nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.bar nav::-webkit-scrollbar{display:none}
+.bar a{flex-shrink:0;color:var(--mut);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px;display:flex;align-items:center;gap:6px}
+.bar a:hover{color:var(--ink);background:var(--glass)}
+.bar a.on{color:#03121a;background:var(--acc);font-weight:700}
+.bar a .ck{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.18)}
+.bar a.done .ck{background:var(--mint)}
+.bar a:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+section.lesson{padding:64px 0 8px;display:grid;gap:18px}
+.lh{display:grid;gap:10px}
+.who{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;padding:5px 10px;border-radius:999px;color:var(--k,var(--teal));background:color-mix(in srgb,var(--k,var(--teal)) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--k,var(--teal)) 45%,transparent)}
+.tag.gold{--k:var(--gold)}.tag.coral{--k:var(--coral)}.tag.mint{--k:var(--mint)}
+h2{font-size:clamp(30px,5vw,44px);font-weight:750;letter-spacing:-.04em;line-height:1.04;margin:0;text-wrap:balance}
+h2 em{color:var(--acc)}
+.idea{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,28px);line-height:1.25;color:#fff;margin:0;max-width:40ch}
+h3{font-size:19px;letter-spacing:-.02em;line-height:1.25;margin:0}
+p{margin:0}
+.glass{background:linear-gradient(155deg,rgba(28,52,64,.78),rgba(9,22,31,.80) 55%,rgba(14,32,42,.82));box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 0 1px rgba(255,255,255,.08),0 40px 90px -45px rgba(0,0,0,.85);border-radius:22px}
+.pad{padding:22px;display:grid;gap:12px;align-content:start;min-width:0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:700px){.grid2{grid-template-columns:minmax(0,1fr)}}
+ul.clean{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+ul.clean li{padding-left:18px;position:relative;color:var(--mut)}
+ul.clean li b{color:var(--ink);font-weight:600}
+ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+ol.num{margin:0;padding:0;list-style:none;counter-reset:n;display:grid;gap:10px}
+ol.num li{counter-increment:n;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;color:var(--mut)}
+ol.num li::before{content:counter(n);font:700 15px var(--mono);color:var(--acc);text-align:center;padding-top:2px}
+ol.num li b{color:var(--ink);font-weight:600}
+.lbl{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.say{position:relative;margin:0;padding:15px 18px 15px 20px;border-radius:16px;background:rgba(255,255,255,.055);box-shadow:inset 3px 0 0 var(--k,var(--acc));font-size:17px;line-height:1.55;color:#fff}
+.say .stage{display:block;color:var(--dim);font-style:italic;font-size:14.5px;margin-top:6px}
+.say .them{display:block;color:var(--mut);margin-bottom:4px}
+.say .them::before{content:"Them: ";font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.copy{float:right;margin:-4px -6px 6px 10px;font:600 12px/1 var(--sans);color:var(--mut);background:rgba(255,255,255,.07);border:0;border-radius:999px;padding:7px 11px;cursor:pointer}
+.copy:hover{color:var(--ink);background:rgba(255,255,255,.14)}
+.copy.ok{color:#04150d;background:var(--mint)}
+.acac{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.acac div{padding:16px;border-radius:18px;background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 1px var(--line);display:grid;gap:6px;align-content:start}
+.acac .L{font-family:var(--serif);font-style:italic;font-size:46px;line-height:.9;color:var(--acc)}
+.acac b{font-size:16px}
+.acac span{font-size:14.5px;color:var(--mut);line-height:1.45}
+@media (max-width:760px){.acac{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vs div{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.04);font-size:15.5px}
+.vs .n{color:var(--dim);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--coral) 70%,transparent)}
+.vs .h{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--coral);background:none;padding:0 4px}
+.vs .h.y{color:var(--mint)}
+.stat{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.stat .big{font:800 clamp(40px,7vw,64px)/1 var(--sans);letter-spacing:-.04em;color:var(--acc)}
+.stat .d{color:var(--mut);max-width:44ch}
+.src{font-size:14px;color:var(--dim)}
+.src b{color:var(--mut);font-weight:600}
+.rep{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:700px){.rep{grid-template-columns:minmax(0,1fr)}}
+.quiz{padding:22px;display:grid;gap:12px}
+.quiz .q{font-weight:600;font-size:17.5px}
+.quiz .opts{display:grid;gap:8px}
+.quiz button.o{text-align:left;font:inherit;font-size:16px;color:var(--ink);background:rgba(255,255,255,.05);border:0;box-shadow:inset 0 0 0 1px var(--line);border-radius:14px;padding:12px 16px;cursor:pointer}
+.quiz button.o:hover{background:rgba(255,255,255,.09)}
+.quiz button.o.right{background:color-mix(in srgb,var(--mint) 18%,transparent);box-shadow:inset 0 0 0 1px var(--mint)}
+.quiz button.o.wrong{background:color-mix(in srgb,var(--coral) 14%,transparent);box-shadow:inset 0 0 0 1px var(--coral)}
+.quiz .fb{font-size:15.5px;color:var(--mut)}
+.done-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.mark{font:600 14.5px var(--sans);color:var(--ink);background:var(--glass);border:0;box-shadow:inset 0 0 0 1px var(--line);border-radius:999px;padding:10px 16px;cursor:pointer}
+.mark[aria-pressed="true"]{color:#04150d;background:var(--mint);box-shadow:none}
+footer.end{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);display:grid;gap:8px;color:var(--dim);font-size:14.5px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><svg viewBox="0 0 1920 260" preserveAspectRatio="none"><path d="M0 260 L0 170 L220 110 L380 150 L560 70 L760 140 L930 95 L1120 160 L1300 80 L1480 130 L1660 60 L1920 150 L1920 260Z" fill="#04101a" opacity=".9"/><path d="M0 260 L0 210 L300 165 L520 200 L800 150 L1060 205 L1340 160 L1600 200 L1920 170 L1920 260Z" fill="#020a10"/></svg></div>
+
+<div class="wrap">
+  <div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Team RISE"><defs><clipPath id="rc"><circle cx="100" cy="100" r="90"/></clipPath><radialGradient id="rcg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#3f8c9c"/><stop offset="1" stop-color="#25586a"/></radialGradient></defs><circle cx="100" cy="100" r="99" fill="#fff"/><circle cx="100" cy="100" r="91" fill="url(#rcg)"/><g clip-path="url(#rc)"><g fill="#fff"><polygon points="100,122 -49.6,110.5 -44.5,81.7"/><polygon points="100,122 -36.6,60.0 -22.0,34.7"/><polygon points="100,122 -7.2,17.1 15.3,-1.8"/><polygon points="100,122 35.2,-13.3 62.7,-23.3"/><polygon points="100,122 85.4,-27.3 114.6,-27.3"/><polygon points="100,122 137.3,-23.3 164.8,-13.3"/><polygon points="100,122 184.7,-1.8 207.2,17.1"/><polygon points="100,122 222.0,34.7 236.6,60.0"/><polygon points="100,122 244.5,81.7 249.6,110.5"/></g><path d="M-20 205 L100 110 L220 205Z" fill="#fff"/><path d="M62 140 q19 -9 38 -2 t38 -2" stroke="#33707f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M-20 205 L100 110 L220 205" stroke="#33707f" stroke-width="3" fill="none"/><text x="100" y="181" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="800" fill="#33707f">RISE</text></g></svg><div><div class="mono">Team RISE</div><div class="mono" style="color:var(--mut);letter-spacing:.14em">Field training</div></div></div>
+
+  <div class="hero">
+    <div class="eyebrow mono">A course from Thursday training · Brett and Gene Copa</div>
+    <h1>Closing with <em>confidence.</em></h1>
+    <p class="lede">Two leaders, one hour. <b>Brett</b> (Army Ranger, FBI SWAT commander, Fortune 200 VP) on handling objections without a fight. <b>Gene Copa</b> (police officer, mortgage company owner, lawyer for 20 years) on sitting with high net worth families, and the one question that moves your whole market up.</p>
+    <div class="chain" aria-label="The course in one line"><span>Agree</span><i>→</i><span>Clarify</span><i>→</i><span>Address</span><i>→</i><span>Close</span><i>→</i><span>Bring the team</span><i>→</i><span>Ask who they admire</span></div>
+    <div class="prog" aria-live="polite"><div class="m"><i id="pbar"></i></div><span id="ptxt">0 of 10 lessons done</span></div>
+    <div class="btnrow"><a class="btn" href="#l1">Start lesson 1</a><a class="btn ghost" href="cheat-sheet.pdf" target="_blank" rel="noopener">Cheat sheet (PDF)</a></div>
+  </div>
+
+  <div class="bar"><nav aria-label="Lessons" id="nav"></nav></div>
+
+  <main id="lessons"></main>
+
+  <footer class="end">
+    <div><b style="color:var(--mut)">Where this came from.</b> A Team RFM Thursday training hosted by Brittany: Brett on objections (minutes 2 to 21) and Gene Copa on high net worth clients (minutes 25 to 53). Lines marked as theirs are close to their words. Prospect lines were adjusted to our good words.</div>
+    <div>Internal team training. Not for clients. Progress saves in this browser only.</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+var L=[
+{id:'l1',n:1,by:'Brett',t:'Objections are <em>not</em> rejections',nav:'Not a no',
+ idea:'"Too expensive" does not mean "I don\'t want it." It means "help me see it clearer."',
+ body:`<div class="grid2">
+  <div class="glass pad"><span class="lbl">What an objection is</span><ul class="clean">
+   <li><b>An invitation to clarify.</b> They may be interested and just need more information, a different budget, or more time on the decision.</li>
+   <li><b>Our job is not to assume.</b> It is to understand the concern and help them make a decision.</li>
+   <li><b>Never argue.</b> Nobody wants to be wrong. Don't turn one concern into a fight.</li></ul></div>
+  <div class="glass pad"><span class="lbl">Good news</span><div class="stat"><span class="big">10 to 15</span><span class="d">That's about how many objections exist. Every one you'll ever hear is a version of the same few.</span></div>
+   <p style="color:var(--mut)">People aren't that complicated. Show the same thing to 100 families and you hear the same patterns. So you can prepare.</p></div>
+ </div>`,
+ drill:'Sit down with your trainer or the base shop. "What objections did we hear in the last 30, 60, 90 days?" Write every one. Then write your line for each.',
+ real:'Bring your list to this week\'s training. Bet you can\'t get past 15.',
+ quiz:{q:'A prospect says "it\'s too expensive." What does that usually mean?',o:['They don\'t want it','They need more clarity','They\'re being rude to you'],a:1,fb:'Right. Expensive is not the same as "I don\'t want it." It\'s an invitation to clarify.'}},
+
+{id:'l2',n:2,by:'Brett',t:'Agree, Clarify, Address, <em>Close.</em>',nav:'ACAC',
+ idea:'A seven-minute answer to the wrong question is the wrong answer.',
+ body:`<div class="acac">
+  <div><span class="L">A</span><b>Agree</b><span>Agree with the feeling, not the conclusion. "You're right, it's not cheap." Never "Yeah, it's way too much."</span></div>
+  <div><span class="L">C</span><b>Clarify</b><span>The first thing they say is not the real concern. Ask what they mean before you answer anything.</span></div>
+  <div><span class="L">A</span><b>Address</b><span>Answer only the real question. No monologue.</span></div>
+  <div><span class="L">C</span><b>Close</b><span>Ask them to take action. Then stop. Don't start a second presentation.</span></div></div>
+ <div class="glass pad"><span class="lbl">The two mistakes</span><ul class="clean">
+  <li><b>Skipping Clarify.</b> They say "too expensive," you defend the value for seven minutes, and the real issue was the budget. Wrong answer.</li>
+  <li><b>Talking past the ask.</b> You handle the concern, then go back into the whole presentation. People talk themselves right out of a yes.</li></ul>
+  <p class="src"><b>Brittany's tip:</b> write ACAC at the top of your notes for every field training. When a question comes, just walk the letters.</p></div>`,
+ drill:'Your trainer throws three objections at you. Say the four letters out loud as you answer each one. Score yourself: did you clarify before you answered?',
+ real:'Write ACAC on your notes for your next sit-down.',
+ quiz:{q:'Which step, when skipped, causes the seven-minute monologue?',o:['Agree','Clarify','Close'],a:1,fb:'Yes. Clarify finds the real question, so your answer is short and right.'}},
+
+{id:'l3',n:3,by:'Brett',t:'The three you\'ll hear <em>most</em>',nav:'The big three',
+ idea:'Prepare the three you hear every week, and most sit-downs get easier.',
+ body:`<div class="glass pad"><span class="lbl">1. "It's too expensive"</span>
+  <p class="say" data-copy><span class="them">It's too expensive.</span>You're right, it's not cheap. It's real money. When you say it's too much, is it that the monthly amount doesn't fit your budget, that what you get doesn't feel worth it yet, or something else? Tell me what feels like too much.</p>
+  <ul class="clean"><li><b>Budget:</b> don't force it. Go back, lower the amount, talk trade-offs, find what fits.</li><li><b>Value:</b> a different answer. Show how it solves the exact things they told you.</li></ul></div>
+ <div class="glass pad"><span class="lbl">2. "I need to talk to my spouse"</span>
+  <p class="src"><b>Best fix:</b> prevent it. If they're married, both are on the call from the start. Don't begin without them.</p>
+  <p class="say" data-copy><span class="them">I need to talk to my wife.</span>Of course. This is a big decision, not one you make without her. What do you think she'll say when you tell her?</p>
+  <p style="color:var(--mut)">Their answer is the real objection. ("She'll want to know what it costs." They haven't asked her. That's their worry.)</p>
+  <p class="say" data-copy>That makes sense. Is she available to join us right now, so we can look at it and decide together?</p>
+  <p class="src">With permission, bring her in. Answer both people's questions. When it fits their budget and their needs, ask for the decision.</p></div>
+ <div class="glass pad"><span class="lbl">3. "I need to think about it"</span>
+  <p class="say" data-copy><span class="them">I need to think about it.</span>Absolutely. It's a big decision and you should think it through. What specifically do you want to think through?</p>
+  <p class="say" data-copy><span class="them">What happens if my situation changes?</span>Great question. You should understand that before moving forward. Let's work through it together.</p>
+  <p class="src">Then be transparent: the options, what they're agreeing to, and what changing later would mean. Answer that one question. Then ask again.</p></div>`,
+ drill:'Say "drill me on the big three" to Paul. Get each one three times in a row, clean.',
+ real:'Next married couple: confirm both will be there before you book.',
+ quiz:{q:'"I need to talk to my husband." What do you ask first?',o:['"Why can\'t you decide on your own?"','"What do you think he\'ll say when you tell him?"','"Okay, I\'ll follow up next week."'],a:1,fb:'Yes. Their guess about the spouse is usually their own real concern.'}},
+
+{id:'l4',n:4,by:'Brett',t:'Actually <em>ask.</em>',nav:'Ask',
+ idea:'The only real close is asking them to take action.',
+ body:`<div class="glass pad"><div class="stat"><span class="big">75 to 80%</span><span class="d">of the sales calls Brett has audited (thousands, over 20 years) never actually asked for the decision. The professional thought they did.</span></div>
+  <p style="color:var(--mut)">Agreeing is not asking. Explaining is not asking. Clarifying is not asking. If you didn't ask them to take an action, you didn't ask.</p></div>
+ <div class="glass pad"><span class="lbl">Ask, and give a reason</span>
+  <p style="color:var(--mut)">Brett told the story from memory: people in a water line said yes far more often when the person asking to cut gave a reason, even a weak one. The classic version is Ellen Langer's 1978 Harvard copy machine study: about <b style="color:#fff">60%</b> said yes to a plain ask, about <b style="color:#fff">93%</b> when a reason was added, even "because I have to make copies."</p>
+  <p style="color:var(--mut)">Your reason is not weak. It's their family.</p>
+  <p class="say" data-copy>Based on everything you told me, the next step is to get this started so your family is covered this month. Would the 1st or the 15th work better for your monthly contribution?</p></div>`,
+ drill:'Record your next practice sit-down. Count how many times you asked for an action. Zero means you didn\'t ask.',
+ real:'Every sit-down this week ends with a clear ask and a reason.',
+ quiz:{q:'Which of these is an ask?',o:['"Does that make sense?"','"Would the 1st or the 15th work better to get started?"','"Any other questions?"'],a:1,fb:'Right. It asks them to take an action, and it gives two choices.'}},
+
+{id:'l5',n:5,by:'Gene Copa',t:'They\'re just people <em>with more money.</em>',nav:'High net worth',
+ idea:'Confidence comes from preparation and process, not performance.',
+ body:`<div class="grid2">
+  <div class="glass pad"><span class="lbl">The two mistakes</span><ul class="clean">
+   <li><b>Fear.</b> They never have the conversation at all.</li>
+   <li><b>Going solo for the bigger compensation.</b> You don't know the language yet. Same as your first five field trainings: you watch, then you do it with coaching, then alone.</li></ul>
+   <p class="src"><b>Brittany:</b> 50% of something beats 100% of nothing.</p></div>
+  <div class="glass pad"><span class="lbl">Your four jobs</span><ol class="num">
+   <li><b>Relationship owner.</b> Always. The team adds depth, you stay.</li>
+   <li><b>Question asker.</b> You don't have to be the smartest person in the room.</li>
+   <li><b>Team connector.</b> Bring in the right person.</li>
+   <li><b>Follow-through.</b> Be the one who always does what you said.</li></ol></div></div>
+ <div class="glass pad"><span class="lbl">What affluent families notice first</span>
+  <p style="color:var(--mut)">Not your credentials. Your behavior.</p><ul class="clean">
+  <li><b>Composure.</b> When it gets complex, or they mention options you've never heard of, stay calm and ask more questions.</li>
+  <li><b>Care.</b> Treat personal and business details gently. Don't try to bowl anyone over.</li>
+  <li><b>Knowing when to pause.</b> "I need to ask a few more questions so I get you the right answers."</li></ul>
+  <p class="src"><b>Gene:</b> they decide whether you're trustworthy before they ever judge a recommendation.</p></div>`,
+ drill:'Name three people on your list you\'ve been scared to sit with. Say out loud what your four jobs would be with each one.',
+ real:'Pick one. Ask your trainer to be the experienced teammate in the room.',
+ quiz:{q:'A business owner worth $25 million says yes to a conversation. What\'s the move?',o:['Go alone so you keep all the compensation','Bring an experienced teammate, and you stay the relationship owner','Wait until you have more experience'],a:1,fb:'Yes. Watch, do it with coaching, then alone. You never give up the relationship.'}},
+
+{id:'l6',n:6,by:'Gene Copa',t:'Ten minutes before, <em>five minutes in.</em>',nav:'Prep and open',
+ idea:'Every conversation has one goal: understand what matters and earn the next conversation.',
+ body:`<div class="grid2">
+  <div class="glass pad"><span class="lbl">Four things clear before you walk in</span><ol class="num">
+   <li><b>Your role.</b> Introduce who we are, what we do, why we do it. Then ask questions.</li>
+   <li><b>Your questions.</b> You already have them: Steps 1 to 5. Their answers open the next questions.</li>
+   <li><b>Your resources.</b> Hundreds of people in RFM have the skills you don't have yet.</li>
+   <li><b>Your next step.</b> Who do you connect this family to?</li></ol></div>
+  <div class="glass pad"><span class="lbl">The 10-minute prep</span><ol class="num">
+   <li><b>Learn the context.</b> Get it from the person who introduced you. Pass it to your trainer.</li>
+   <li><b>Choose your questions.</b></li>
+   <li><b>Plan the support.</b> Who on the team, and when.</li></ol>
+   <p class="src">Leave with one clear priority and one agreed next step. You don't have to solve their whole life in one sitting.</p></div></div>
+ <div class="glass pad"><span class="lbl">The first five minutes</span>
+  <div class="chain"><span>Thank them</span><span>Confirm the time</span><span>Ask to take notes</span><span>Set the purpose</span><span>Set the boundary</span></div>
+  <p class="say" data-copy>My goal today is to understand what you're working toward, what concerns you, and how our team can add value. As we find where we can help, I'll bring the right person into our next conversation.</p></div>
+ <div class="glass pad"><span class="lbl">The four-part conversation</span><ol class="num">
+  <li><b>What's happening now?</b></li><li><b>What matters most?</b></li><li><b>What could disrupt that plan for you?</b></li><li><b>Who and what belongs in our next conversation?</b></li></ol>
+  <p class="src"><b>Listen for:</b> decisions, dependencies, deadlines, and people who could be affected.</p></div>`,
+ drill:'Practice the first five minutes with a teammate, start to finish, in under two minutes.',
+ real:'Before your next sit-down, take 10 minutes: context, questions, support.',
+ quiz:{q:'What\'s the goal of a first conversation?',o:['Solve everything today','Understand what matters and earn the next conversation','Show them every option you have'],a:1,fb:'Yes. One priority, one next step.'}},
+
+{id:'l7',n:7,by:'Gene Copa',t:'Where the <em>complexity</em> lives',nav:'Four rooms',
+ idea:'Wealthy is not the same as cash. Ask the question, and let them find their own urgency.',
+ body:`<div class="grid2">
+  <div class="glass pad"><span class="tag gold">Business owners</span><p style="color:var(--mut)">They may carry the family's wealth and its biggest risk.</p><ul class="clean">
+   <li>What should happen if you can't lead the business?</li><li>How dependent is the company on you, or one key person?</li><li>How current are your buy-sell terms, and how are they funded?</li><li>What does a successful exit look like for your family?</li></ul></div>
+  <div class="glass pad"><span class="tag coral">Professionals</span><p style="color:var(--mut)">Doctors, dentists, lawyers. Income depends on their own effort, and their staff depends on them.</p><ul class="clean">
+   <li>Who depends on you inside the practice, and who depends on you at home?</li><li>What planning already involves your attorney or CPA?</li></ul></div>
+  <div class="glass pad"><span class="tag">Executives with stock</span><p style="color:var(--mut)">Concentrated stock, deferred compensation, career moves. Many are stressed in the C-suite.</p><ul class="clean">
+   <li>What changes financially if you leave, retire, or take another role?</li><li>How much of your financial future depends on one company's stock?</li></ul></div>
+  <div class="glass pad"><span class="tag mint">Property and legacy</span><p style="color:var(--mut)">Rich on paper, short on cash. A big tax bill can force a sale at the worst time.</p><ul class="clean">
+   <li>How much of your wealth is tied to real estate?</li><li>How easily could the family create cash if they needed it?</li><li>Who should benefit, and what should the plan keep doing after you're gone?</li></ul></div></div>
+ <div class="glass pad"><span class="lbl">Buy-sell in one picture</span><p style="color:var(--mut)">Two partners own a business. One dies. Without a buy-sell, the survivor is now partners with the spouse. A buy-sell sets the terms ahead of time, and life insurance is often what funds the buyout.</p>
+  <span class="lbl" style="margin-top:6px">Gene's two stories (no names)</span><ul class="clean">
+  <li>A $30 million business sale: Gene brought in teammates, and the potential tax bill went from about $14 million to about $1.5 million.</li>
+  <li>An executive with about $115 million in one company's stock, bought at 9 cents a share: without planning, about $50 million in estate tax, and heirs forced to sell shares to pay it.</li></ul></div>`,
+ drill:'Pick one of the four rooms. Ask a teammate the questions as if they live there. Don\'t give a single answer. Only questions.',
+ real:'Name one person you know in each room.',
+ quiz:{q:'You ask an owner, "How current are your buy-sell terms?" and they get worried. What do you do?',o:['Push them to act today','Let the urgency be theirs and keep asking questions','Change the subject'],a:1,fb:'Yes. Urgency they create works for you. Urgency you create breaks trust.'}},
+
+{id:'l8',n:8,by:'Gene Copa',t:'Words that <em>build trust</em>',nav:'Trust words',
+ idea:'When you don\'t know, say so, use the team, and lock the next step.',
+ body:`<div class="glass pad"><div class="vs">
+  <div class="h">Less effective</div><div class="h y">Instead</div>
+  <div class="n">I have the perfect solution.</div><div>Let us understand the situation first.</div>
+  <div class="n">This is what wealthy people do.</div><div>How are you thinking about it today?</div>
+  <div class="n">You need to move quickly.</div><div>What would make this worth another conversation?</div>
+  <div class="n">I can handle all that.</div><div>I want to bring the right person into that part of the discussion.</div></div>
+  <p class="src">Notice they're mostly questions. No labels, no assumptions, no urgency they didn't create.</p></div>
+ <div class="glass pad"><span class="lbl">When you don't know the answer</span><ol class="num">
+  <li><b>Acknowledge it.</b> "That's an important question."</li>
+  <li><b>Don't give half an answer.</b> <span class="say" data-copy style="display:block;margin-top:6px">I think I know what needs to happen here, but I want to verify before I answer.</span></li>
+  <li><b>Use the team.</b> <span class="say" data-copy style="display:block;margin-top:6px">I know who should help us look at that.</span></li>
+  <li><b>Lock the next step.</b> <span class="say" data-copy style="display:block;margin-top:6px">Let's set a follow-up with the right person and the right information.</span></li></ol></div>
+ <div class="glass pad"><span class="lbl">Pencil it in</span><p class="say" data-copy>Let's just pencil something in for next week. If it doesn't work, we can move it.</p><p class="src"><b>Gene:</b> about 95 out of 100 keep the penciled-in time. Every sit-down ends with something on the calendar.</p></div>
+ <div class="glass pad"><span class="lbl">Common responses</span>
+  <p class="say" data-copy><span class="them">I already have an advisor.</span>That makes sense. I'm not asking you to replace anyone. Would you be open to a second perspective on one area, with your current advisors involved when it makes sense?</p>
+  <p class="say" data-copy><span class="them">I'm too busy.</span>I understand. Would a 20-minute conversation next month be reasonable if we keep it focused on one priority?</p>
+  <p class="say" data-copy><span class="them">Just send me some information.</span>I definitely can. What question would you want it to answer, so I send something useful?</p>
+  <p class="say" data-copy><span class="them">I'm not interested.</span>Thank you for being direct. If things change, I'm always here. Would it be ok if I stay in touch from time to time?</p></div>`,
+ drill:'Your trainer asks you a question you can\'t answer. Run the four steps without flinching.',
+ real:'Every sit-down this week ends with a penciled-in next time.',
+ quiz:{q:'A client asks about a strategy you\'ve never heard of. Best move?',o:['Guess so you look smart','"I want to verify before I answer. I know who should help us look at that."','Say it\'s not a good idea'],a:1,fb:'Yes. Protect the trust, use the team, lock the next step.'}},
+
+{id:'l9',n:9,by:'Gene Copa',t:'The question that <em>moves your market up</em>',nav:'The admire question',
+ idea:'Who is the person you admire most financially that you know personally?',
+ body:`<div class="glass pad"><span class="lbl">Ask it every time</span>
+  <p class="say" data-copy>Who is the person you admire most financially that you know personally?</p>
+  <ul class="clean"><li><b>Why it works:</b> people name someone they respect, trust, and see as financially successful.</li>
+  <li><b>What happens over time:</b> ask it consistently and the chain of introductions climbs into more affluent, more complex markets.</li>
+  <li><b>"Know personally" matters.</b> We build on trust. A name they actually know is a warm door.</li>
+  <li><b>When:</b> near the end of every sit-down, when you ask for personal introductions. It sits right next to our partner question: <i>"Who do you know who is really good at their job, yet wants more?"</i></li></ul></div>
+ <div class="glass pad"><span class="lbl">The handoff: ask them to introduce you</span>
+  <p class="say" data-copy>Would you be comfortable introducing us by text or email? You could say I work with a team at RFM that helps families and business owners find gaps, coordinate resources, and make informed decisions. I'd simply like to learn what matters to them and see whether a second conversation makes sense.</p></div>
+ <div class="glass pad"><span class="lbl">Your first words with the new person</span>
+  <p class="say" data-copy>Thank you for making time. I can see why [introducer] thought we should meet. I'd like to learn about your priorities first. Then I can explain where our team may be useful.</p>
+  <p class="src"><b>Gene's rule:</b> don't borrow the introducer's trust and spend it on a pitch.</p></div>
+ <div class="glass pad"><span class="lbl">Opening a warm relationship (someone you already know)</span>
+  <p style="color:var(--mut)">Use permission and relevance. No product talk. No "I can save you money" or "I can save you taxes." The only goal is permission to talk.</p>
+  <p class="say" data-copy>I've been learning more about how business owners and professionals protect what they built. I thought of you because your situation may involve some of the same questions. Would you be open to a conversation?</p>
+  <p class="say" data-copy>I've always respected what you've built. I'd value the chance to learn how you think about protecting it and planning for what's next. If something useful comes out of it, I can bring in people from our team with deeper experience.</p></div>`,
+ drill:'Say "drill me on the admire question" to Paul. Ask it, get a name, then run the text or email handoff.',
+ real:'Ask the admire question at every sit-down this week. Log each name in the FNA intake.',
+ quiz:{q:'Why does "that you know personally" matter in the admire question?',o:['It sounds more polite','We build on trust, so a name they actually know is a warm door','It makes the list longer'],a:1,fb:'Yes. A personal connection is what makes the introduction warm.'}},
+
+{id:'l10',n:10,by:'Gene Copa',t:'Watch, do, <em>own it.</em>',nav:'Practice plan',
+ idea:'Watch first, then do it with coaching. Independence comes from there.',
+ body:`<div class="glass pad"><span class="lbl">The offline practice plan</span><ol class="num">
+  <li><b>Choose one relationship from your chicken list.</b> The person you've been afraid to call.</li>
+  <li><b>Write your opener and your questions.</b> Use lessons 6, 7 and 9.</li>
+  <li><b>Rehearse with a leader</b> who will give you direct feedback.</li>
+  <li><b>Schedule the real conversation</b> with support ready.</li>
+  <li><b>Debrief:</b> the language, the signals you missed, the next step.</li></ol></div>
+ <div class="glass pad"><span class="lbl">How fluency grows</span>
+  <div class="chain"><span>Watch first</span><i>→</i><span>Do it with coaching</span><i>→</i><span>Do it alone</span></div>
+  <p style="color:var(--mut)">It's our system. Same as everything we do. Brittany started out excited when a family saved $75. The first $1,000 made her shake. Now it's a couple more zeros. Start wherever you are, and keep asking the admire question.</p></div>`,
+ drill:'Bring your written opener to your next coaching session and rehearse it twice.',
+ real:'Schedule one chicken list conversation this week, with your trainer on standby.',
+ quiz:{q:'What comes right after "watch first"?',o:['Do it alone','Do it with coaching','Teach it'],a:1,fb:'Yes. Watch, do with coaching, then alone.'}}
+];
+
+var KEY='cwc-done', done={};
+try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}}
+
+var nav=document.getElementById('nav'), main=document.getElementById('lessons');
+L.forEach(function(l){
+  var a=document.createElement('a');a.href='#'+l.id;a.innerHTML='<span class="ck"></span>'+l.n+'. '+l.nav;a.dataset.id=l.id;nav.appendChild(a);
+  var s=document.createElement('section');s.className='lesson';s.id=l.id;
+  var q=l.quiz;
+  s.innerHTML='<div class="lh"><div class="who"><span class="tag">Lesson '+l.n+'</span><span class="tag gold">'+l.by+'</span></div><h2>'+l.t+'</h2><p class="idea">'+l.idea+'</p></div>'+l.body+
+   '<div class="rep"><div class="glass pad"><span class="lbl">The drill</span><p style="color:var(--mut)">'+l.drill+'</p></div><div class="glass pad"><span class="lbl">The real rep</span><p style="color:var(--mut)">'+l.real+'</p></div></div>'+
+   '<div class="glass quiz"><span class="lbl">Quick check</span><p class="q">'+q.q+'</p><div class="opts">'+q.o.map(function(o,i){return '<button type="button" class="o" data-i="'+i+'">'+o+'</button>'}).join('')+'</div><p class="fb" aria-live="polite"></p>'+
+   '<div class="done-row"><span class="src">Lesson '+l.n+' of '+L.length+'</span><button type="button" class="mark" aria-pressed="false">Mark lesson done</button></div></div>';
+  main.appendChild(s);
+  s.querySelectorAll('button.o').forEach(function(b){b.addEventListener('click',function(){
+    var i=+b.dataset.i, fb=s.querySelector('.fb');
+    s.querySelectorAll('button.o').forEach(function(x){x.classList.remove('right','wrong')});
+    if(i===q.a){b.classList.add('right');fb.textContent=q.fb;setDone(l.id,true,s)}else{b.classList.add('wrong');fb.textContent='Not quite. Try again.'}
+  })});
+  s.querySelector('.mark').addEventListener('click',function(){setDone(l.id,!done[l.id],s)});
+  if(done[l.id])paint(l.id,s);
+});
+function setDone(id,v,s){if(v)done[id]=1;else delete done[id];save();paint(id,s)}
+function paint(id,s){var m=s.querySelector('.mark');m.setAttribute('aria-pressed',!!done[id]);m.textContent=done[id]?'Done':'Mark lesson done';
+  var a=nav.querySelector('[data-id="'+id+'"]');a.classList.toggle('done',!!done[id]);
+  var n=Object.keys(done).length;document.getElementById('pbar').style.width=(n/L.length*100)+'%';document.getElementById('ptxt').textContent=n+' of '+L.length+' lessons done'}
+(function(){var n=Object.keys(done).length;document.getElementById('pbar').style.width=(n/L.length*100)+'%';document.getElementById('ptxt').textContent=n+' of '+L.length+' lessons done'})();
+
+/* copy buttons */
+document.querySelectorAll('[data-copy]').forEach(function(p){
+  var b=document.createElement('button');b.type='button';b.className='copy';b.textContent='Copy';
+  b.addEventListener('click',function(){var c=p.cloneNode(true);c.querySelectorAll('.copy,.them,.stage').forEach(function(x){x.remove()});
+    var t=c.textContent.trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';b.classList.add('ok');setTimeout(function(){b.textContent='Copy';b.classList.remove('ok')},1400)}).catch(function(){});});
+  p.insertBefore(b,p.firstChild);
+});
+
+/* sunrise + active lesson */
+var sky=document.querySelector('.sky'),links=[].slice.call(nav.querySelectorAll('a')),secs=links.map(function(a){return document.getElementById(a.dataset.id)}),tick=false;
+function onScroll(){tick=false;var h=document.documentElement.scrollHeight-innerHeight,p=h>0?Math.min(1,scrollY/h):0;sky.style.setProperty('--pp',Math.round(p*100)+'%');
+  var cur=-1;secs.forEach(function(s,i){if(s.getBoundingClientRect().top<160)cur=i});
+  links.forEach(function(a,i){var on=i===cur;if(on!==a.classList.contains('on')){a.classList.toggle('on',on);if(on)nav.scrollLeft=a.offsetLeft-nav.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}})}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
